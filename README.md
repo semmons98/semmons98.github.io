@@ -3,8 +3,6 @@ Hello, I'm Spencer Emmons. I'm an undergraduate student at Arizona State Univers
 
 I do research with Dr. Rogier Windhorst's cosmology research group at ASU - currently using JWST images to study star formation at cosmic noon. I have also worked on class research projects relating to planetary science and astrobiology in the past and am particularly interested in studying asteroid impacts and impact seismology in future research. I work as an undergraduate TA for the lab portions of ASU's Intro Astronomy for Non-Majors (AST 111 and AST 112).
 
-Outside of science I sometimes make silly python programs for fun, read books, and make and play games. 
-
 My full CV can be found <a href="{{ site.baseurl }}/pdfs/Full_CV_Updated_12_11_26.pdf" target="_blank">here</a>, and I can be emailed at semmons3@asu.edu.
 
 This semester, Fall 2026, I am taking the following classes:  
