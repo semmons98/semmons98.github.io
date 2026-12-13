@@ -3,7 +3,7 @@ layout: default
 title: Science Education
 permalink: /science_education/
 ---
-# Science Education and Communication
+# Science Education
 
 I have a lot of interest in education and outreach. Currently, I work as an undergraduate TA for the lab portions of ASU's Intro Astronomy for Non-Majors (AST 111 and AST 112). This page is for examples of what I have created for the purpose of astronomy (and science generally) education and outreach. 
 
@@ -75,23 +75,27 @@ Coordinate Systems
 <a href="{{ site.baseurl }}/pdfs/slides/Coordinate Systems F26.pdf" target="_blank">(F26)</a>  
 
 Orbital Motion  
-<a href="{{ site.baseurl }}/pdfs/slides/Orbital Motion F26.pdf" target="_blank">(S26)</a>  
+<a href="{{ site.baseurl }}/pdfs/slides/Orbital Motion F26.pdf" target="_blank">(F26)</a>  
 
 Lunar Observing  
-<a href="{{ site.baseurl }}/pdfs/slides/Lunar Observing F26.pdf" target="_blank">(S26)</a>  
+<a href="{{ site.baseurl }}/pdfs/slides/Lunar Observing F26.pdf" target="_blank">(F26)</a>  
 
 Impact Cratering  
-<a href="{{ site.baseurl }}/pdfs/slides/Impact Cratering F26.pdf" target="_blank">(S26)</a>  
+<a href="{{ site.baseurl }}/pdfs/slides/Impact Cratering F26.pdf" target="_blank">(F26)</a>  
 I did not realize how how much this looked like Jeopardy until I had it up on the screen in front of the students. 
 
 Planetary Surface Processes  
-<a href="{{ site.baseurl }}/pdfs/slides/Planetary Surface Processes F26.pdf" target="_blank">(S26)</a>  
+<a href="{{ site.baseurl }}/pdfs/slides/Planetary Surface Processes F26.pdf" target="_blank">(F26)</a>  
 
 Solar System Formation  
-<a href="{{ site.baseurl }}/pdfs/slides/Solar System Formation F26.pdf" target="_blank">(S26)</a>  
+<a href="{{ site.baseurl }}/pdfs/slides/Solar System Formation F26.pdf" target="_blank">(F26)</a>  
 
 Planetary Atmospheres  
-<a href="{{ site.baseurl }}/pdfs/slides/Planetary Atmospheres F26.pdf" target="_blank">(S26)</a>  
+<a href="{{ site.baseurl }}/pdfs/slides/Planetary Atmospheres F26.pdf" target="_blank">(F26)</a>  
+
+Exoplanets  
+<a href="{{ site.baseurl }}/pdfs/slides/Exoplanets F26.pdf" target="_blank">(F26)</a>  
+The last lab of the semester. The number of exoplanets was checked the night before the, 11/29/26. The image in the top right of slide 9 the image is a .gif, but it is no longer animated in the .pdf.
 
 ### Extra Credit Quiz (F25)
 At the end of my first semester as a TA, Dr. Windhorst gave the TAs permission to create their own extra credit assignments for their students. Not everyone did, but I wrote this quiz. 
