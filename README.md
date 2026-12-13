@@ -14,10 +14,10 @@ This past semester, Fall 2026, I took the following classes:
 and I was a TA for 2 sections of:  
 *AST 111: Introduction to Solar Systems Astronomy, Lab*
 
-Next semester, Spring 2027, I am planning on taking:
-*GLG 406: Geology of Mars*
-*SES 401: SESE Colloqium*
-*GIS 494/598: GIS Methods for Non-Majors*
-*ASB 327 Disaster!*
+Next semester, Spring 2027, I am planning on taking:  
+*GLG 406: Geology of Mars*  
+*SES 401: SESE Colloqium*  
+*GIS 494/598: GIS Methods for Non-Majors*  
+*ASB 327 Disaster!*  
 
 The last two are both accelerated classes with GIS 494/598 in the first half of the semester and ASB 327 in the second. 
