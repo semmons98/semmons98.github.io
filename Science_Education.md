@@ -95,7 +95,7 @@ Planetary Atmospheres
 
 Exoplanets  
 <a href="{{ site.baseurl }}/pdfs/slides/Exoplanets F26.pdf" target="_blank">(F26)</a>  
-The last lab of the semester. The number of exoplanets was checked the night before the, 11/29/26. The image in the top right of slide 9 the image is a .gif, but it is no longer animated in the .pdf.
+The last lab of the semester. The number of exoplanets was checked the night before the, 11/29/26. On slide 8, converting to .pdf seems to have affected the formatting and made the word "to" in the second to last bullet point invisible. The image in the top right of slide 9 the image is a .gif, but it is no longer animated in the .pdf.  
 
 ### Extra Credit Quiz (F25)
 At the end of my first semester as a TA, Dr. Windhorst gave the TAs permission to create their own extra credit assignments for their students. Not everyone did, but I wrote this quiz. 
